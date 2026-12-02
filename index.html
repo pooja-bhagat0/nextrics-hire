@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nextric Hire — your AI career toolkit</title>
+<meta name="description" content="Paste a job description, chat with it, build an ATS resume, practise interviews and track applications — all in one place.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%235146e5'/%3E%3Cpath d='M9 23V9h3l8 10V9h3v14h-3L12 13v10z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<section id="landing" hidden>
+  <header class="top"><a class="brand" href="#/">Nextric<b>Hire</b></a><nav><a href="#features">Features</a><a href="#how">How it works</a><a class="btn" href="#/dashboard">Open the app</a></nav></header>
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>Land the role,<br>not just the interview.</h1>
+      <p>Paste any job description and Nextric Hire reads it with you: what they really want, how your resume measures up, and what to practise next. Everything runs in your browser, nothing to sign up for.</p>
+      <div class="cta"><a class="btn big" href="#/jobs">Paste a job description</a><a class="btn ghost big" href="#/resume-builder">Build my resume</a></div>
+      <p class="fine">Free to use · your data stays on this device</p>
+    </div>
+    <div class="hero-3d"><canvas id="hero" aria-label="Floating resumes orbiting a glowing core"></canvas><div id="hero-fallback" class="stack3d" hidden><i></i><i></i><i></i></div></div>
+  </div>
+  <section id="features" class="wrap"><h2>Eleven tools that talk to each other</h2><p class="lead">Save a job description once, then use it in the chat, the resume builder, the analyzer and the interview room.</p><div id="tiles" class="tiles"></div></section>
+  <section id="how" class="wrap how"><h2>A simple way to work</h2><ol><li><b>Save the job.</b> Paste the description; we pull out the title, duties and must-haves.</li><li><b>Shape your story.</b> Chat about the role, then build or tailor a resume and cover letter that fits it.</li><li><b>Practise and track.</b> Rehearse the interview out loud, test your skills, and move the application across your board.</li></ol></section>
+  <footer class="wrap foot">Nextric Hire · a minor project by GTBIT students · AI answers can be wrong, so always review them.</footer>
+</section>
+
+<div id="app" hidden>
+  <header class="mbar"><a class="brand" href="#/">Nextric<b>Hire</b></a><button id="menu" class="btn2" aria-label="Menu">Menu</button></header>
+  <aside id="side"><a class="brand" href="#/">Nextric<b>Hire</b></a><nav id="nav"></nav><div class="meter"><span id="meter-t">AI requests today</span><div class="bar"><i id="meter-b"></i></div></div></aside>
+  <main id="view"></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
